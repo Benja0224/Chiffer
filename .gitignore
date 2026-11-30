@@ -4,3 +4,5 @@ tmpdb.sql
 ciphers.db-shm
 ciphers.db-wal
 TODO.md
+chiffer-site.log
+Chiffer.service
