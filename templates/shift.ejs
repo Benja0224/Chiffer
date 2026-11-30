@@ -1,7 +1,7 @@
 <%- include("general/header.ejs")%> 
 <div class='cipher-box'>
     <span>
-    <h3>Förskjutning</h3><button type="button" onclick="setModal('shift')" class="btn btn-primary btn-lg modal-btn" data-toggle="modal" data-target="#infoModal"><i class="glyphicon glyphicon-question-sign"></i></button>
+    <h3>Förskjutning</h3><button type="button" onclick="setModal('shift')" class="btn btn-primary btn-lg modal-btn" data-toggle="modal" data-target="#infoModal"><i class="bi bi-question-circle"></i></button>
     </span>
         <form>
             <h4>Förskjutning</h4>
@@ -16,8 +16,8 @@
             <textarea rows="1" id="shift_text" >abc</textarea>
         </form> 
         <span class="button-box">
-        <button onClick="encodeShift()" id="#">encode</button>  
-        <button onClick="decodeShift()" id="#">decode</button>  
+        <button class="btn btn-light" onClick="encodeShift()" id="#">encode</button>  
+        <button class="btn btn-light" onClick="decodeShift()" id="#">decode</button>  
         </span>
         <div id="resultShift"></div>
 </div>

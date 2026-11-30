@@ -1,7 +1,7 @@
 <%- include("general/header.ejs")%> 
 <div class='cipher-box'>
     <span>
-        <h3>Bokstavschiffer</h3><button type="button" onclick="setModal('bokstavschiffer')" class="btn btn-primary btn-lg modal-btn" data-toggle="modal" data-target="#infoModal"><i class="glyphicon glyphicon-question-sign"></i></button>
+        <h3>Bokstavschiffer</h3><button type="button" onclick="setModal('bokstavschiffer')" class="btn btn-primary btn-lg modal-btn" data-toggle="modal" data-target="#infoModal"><i class="bi bi-question-circle"></i></button>
     </span>  
             <form>
                 <h4>Alphabete</h4>
@@ -24,8 +24,8 @@
                 <h4>Text</h4>
                 <textarea rows="1" id="bokText" >Lorem Ipsum!</textarea>
             <span class="button-box">
-                <button onClick="encodeBok()" id="#">encode</button>  
-                <button onClick="decodeBok()" id="#">decode</button>  
+                <button class="btn btn-light" onClick="encodeBok()" id="#">encode</button>  
+                <button class="btn btn-light" onClick="decodeBok()" id="#">decode</button>  
             </span>
             <div id="resultBok"></div>
     </div>

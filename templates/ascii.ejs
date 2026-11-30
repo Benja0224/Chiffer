@@ -1,7 +1,7 @@
 <%- include("general/header.ejs")%> 
 <div class='cipher-box'>
             <span>
-                <h3>ASCII</h3><button type="button" onclick="setModal('ascii')" class="btn btn-primary btn-lg modal-btn" data-toggle="modal" data-target="#infoModal"><i class="glyphicon glyphicon-question-sign"></i></button>
+                <h3>ASCII</h3><button type="button" onclick="setModal('ascii')" class="btn btn-primary btn-lg modal-btn" data-toggle="modal" data-target="#infoModal"><i class="bi bi-question-circle"></i></button>
             </span>
             <form>
                 <h4>Alternativ</h4>
@@ -28,8 +28,8 @@
                 </div>
             </form> 
             <span class="button-box">
-                <button onClick="encodeASCII()" id="#">encode</button>
-                <button onClick="decodeASCII()" id="#">decode</button> 
+                <button class="btn btn-light" onClick="encodeASCII()" id="#">encode</button>
+                <button class="btn btn-light" onClick="decodeASCII()" id="#">decode</button> 
             </span>
              
             

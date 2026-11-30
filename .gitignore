@@ -3,3 +3,4 @@ schema.sql
 tmpdb.sql
 ciphers.db-shm
 ciphers.db-wal
+TODO.md

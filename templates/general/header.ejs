@@ -5,64 +5,129 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Cache-Control" content="no-store">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://www.w3schools.com/lib/w3.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="/style/chiffer.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    </head>
     <script src='/scripts/<%=scriptName%>'></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
-</head>
+    <script src='/scripts/main.js'></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
 <body>
     <div class="container">
     <div id="heading"><h1>Chiffer</h1></div>
-    <ul class="nav nav-tabs">
-        <li class="active"><a href="/">Home</a></li>
-        <li class=""><a href="/chiffer/morse">Morse</a></li>
-        <li class="dropdown">
-            <a class="dropdown-toggle" data-toggle="dropdown" href="#">Klassiska
-            <span class="caret"></span></a>
+
+    <ul class="nav nav-tabs d-none d-lg-flex" id="navbar">
+        <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="/chiffer/morse">Morse</a></li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Klassiska
+            <span class="caret"></span></a> 
             <ul class="dropdown-menu">
-                <li class=""><a href="/chiffer/brad">Brädgård</a></li>
-                <li><a href="/chiffer/shift">Förskjutning</a></li>
-                <li><a href="/chiffer/scout">Scout</a></li>
+                <li class="dropdown-item"><a href="/chiffer/brad">Brädgård</a></li>
+                <li class="dropdown-item"><a href="/chiffer/shift">Förskjutning</a></li>
+                <li class="dropdown-item"><a href="/chiffer/scout">Scout</a></li>
             </ul>
         </li>
-        <li class="dropdown">
-            <a class="dropdown-toggle" data-toggle="dropdown" href="#">Sifferbaserade
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Sifferbaserade
             <span class="caret"></span></a>
             <ul class="dropdown-menu">
-                <li class=""><a href="/chiffer/ascii">ASCII</a></li>
-                <li class=""><a href="/chiffer/t9">T9</a></li>
-                <li><a href="/chiffer/number">Sifferchiffer</a></li>
+                <li class="dropdown-item"><a href="/chiffer/ascii">ASCII</a></li>
+                <li class="dropdown-item"><a href="/chiffer/t9">T9</a></li>
+                <li class="dropdown-item"><a href="/chiffer/number">Sifferchiffer</a></li>
             </ul>
         </li>
-        <li class="dropdown">
-            <a class="dropdown-toggle" data-toggle="dropdown" href="#">Bokstavbaserade
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Bokstavbaserade
             <span class="caret"></span></a>
             <ul class="dropdown-menu">
-                <li><a href="/chiffer/shift">Förskjutning</a></li>
-                <li><a href="/chiffer/vig">Vigenere</a></li>
-                <li class=""><a href="/chiffer/twin">Tvillings</a></li>
-                <li class=""><a href="/chiffer/letter">Bokstavschiffer</a></li>
-                <li class=""><a href="/chiffer/back">Baklänges</a></li>
-                <li class=""><a href="/chiffer/playfair">Playfair</a></li>
+                <li class="dropdown-item"><a href="/chiffer/shift">Förskjutning</a></li>
+                <li class="dropdown-item"><a href="/chiffer/vig">Vigenere</a></li>
+                <li class="dropdown-item"><a href="/chiffer/twin">Tvillings</a></li>
+                <li class="dropdown-item"><a href="/chiffer/letter">Bokstavschiffer</a></li>
+                <li class="dropdown-item"><a href="/chiffer/back">Baklänges</a></li>
+                <li class="dropdown-item"><a href="/chiffer/playfair">Playfair</a></li>
             </ul>
         </li>
-        <li class="dropdown">
-            <a class="dropdown-toggle" data-toggle="dropdown" href="#">Enkla
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Enkla
             <span class="caret"></span></a>
             <ul class="dropdown-menu">        
-                <li class=""><a href="/chiffer/back">Baklänges</a></li>
-                <li class=""><a href="/chiffer/ziza">Zick zack</a></li>
+                <li class="dropdown-item"><a href="/chiffer/back">Baklänges</a></li>
+                <li class="dropdown-item"><a href="/chiffer/ziza">Zick zack</a></li>
             </ul>
         </li>
-        <li class="dropdown">
-            <a class="dropdown-toggle" data-toggle="dropdown" href="#">Symbolchiffer
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">Symbolchiffer
             <span class="caret"></span></a>
             <ul class="dropdown-menu">
-                <li class=""><a href="/chiffer/brad">Brädgård</a></li>
-                <li class=""><a href="/chiffer/rune">Runor</a></li>
+                <li class="dropdown-item"><a href="/chiffer/brad">Brädgård</a></li>
+                <li class="dropdown-item"><a href="/chiffer/rune">Runor</a></li>
             </ul>
         </li>
     </ul>
+
+    <nav class="navbar navbar-expand-lg d-flex d-lg-none">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="/">Hem</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="/chiffer/morse">Morse</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#classicNavCollapse" href="#">
+                            Klassiska <i class="bi bi-caret-down-fill small-icon" aria-hidden="true"></i>
+                        </a>
+                        <ul id="classicNavCollapse" class="accordion-collapse collapse accordion-menu">
+                            <li class=""><a href="/chiffer/brad">Brädgård</a></li>
+                            <li class=""><a href="/chiffer/shift">Förskjutning</a></li>
+                            <li class=""><a href="/chiffer/scout">Scout</a></li>
+                        </ul>       
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#numNavCollapse" href="#">
+                            Sifferbaserade
+                            <i class="bi bi-caret-down-fill small-icon" aria-hidden="true"></i></a>
+                        <ul id="numNavCollapse" class="accordion-collapse collapse accordion-menu">
+                            <li class=""><a href="/chiffer/ascii">ASCII</a></li>
+                            <li class=""><a href="/chiffer/t9">T9</a></li>
+                            <li class=""><a href="/chiffer/number">Sifferchiffer</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#letterNavCollapse" href="#">
+                            Bokstavbaserade
+                            <i class="bi bi-caret-down-fill small-icon" aria-hidden="true"></i></a>
+                        <ul id="letterNavCollapse" class="accordion-collapse collapse accordion-menu">
+                            <li class=""><a href="/chiffer/shift">Förskjutning</a></li>
+                            <li class=""><a href="/chiffer/vig">Vigenere</a></li>
+                            <li class=""><a href="/chiffer/twin">Tvillings</a></li>
+                            <li class=""><a href="/chiffer/letter">Bokstavschiffer</a></li>
+                            <li class=""><a href="/chiffer/back">Baklänges</a></li>
+                            <li class=""><a href="/chiffer/playfair">Playfair</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#easyNavCollapse" href="#">
+                            Enkla
+                            <i class="bi bi-caret-down-fill small-icon" aria-hidden="true"></i></a>
+                        <ul id="easyNavCollapse" class="accordion-collapse collapse accordion-menu">
+                            <li class=""><a href="/chiffer/back">Baklänges</a></li>
+                            <li class=""><a href="/chiffer/ziza">Zick zack</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#symbolNavCollapse" href="#">
+                            Symbolchiffer
+                            <i class="bi bi-caret-down-fill small-icon" aria-hidden="true"></i></a>
+                        <ul id="symbolNavCollapse" class="accordion-collapse collapse accordion-menu">
+                            <li class=""><a href="/chiffer/brad">Brädgård</a></li>
+                            <li class=""><a href="/chiffer/rune">Runor</a></li>
+                        </ul>       
+                    </li>
+                </ul>
+            </div>
+        </div></nav>

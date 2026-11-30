@@ -1,15 +1,15 @@
 <%- include("general/header.ejs")%> 
 <div class='cipher-box'>
     <span>
-        <h3>T9</h3><button type="button" onclick="setModal('t9')" class="btn btn-primary btn-lg modal-btn" data-toggle="modal" data-target="#infoModal"><i class="glyphicon glyphicon-question-sign"></i></button>
+        <h3>T9</h3><button type="button" onclick="setModal('t9')" class="btn btn-primary btn-lg modal-btn" data-toggle="modal" data-target="#infoModal"><i class="bi bi-question-circle"></i></button>
     </span>
         <form>
             <h4>Text</h4>
             <textarea rows="1" id="textT9" >a</textarea>
         </form> 
         <span class="button-box">
-        <button onClick="encodeT9()" id="#">encode</button>
-        <button onClick="decodeT9()" id="#">decode</button>  
+        <button class="btn btn-light" onClick="encodeT9()" id="#">encode</button>
+        <button class="btn btn-light" onClick="decodeT9()" id="#">decode</button>  
         </span>
         <div id="resultT9" ></div>
 </div>
