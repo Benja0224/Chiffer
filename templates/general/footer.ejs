@@ -1,17 +1,19 @@
 <!-- The modal -->
-<div class="modal fade" id="infoModal" tabindex="-1" role="dialog" aria-labelledby="modalLabel" aria-hidden="true">
-    <div class="modal-dialog" role="document">
+
+<div class="modal fade" id="infoModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
         <div class="modal-content">
             <div class="modal-header">
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
                 <h4 class="modal-title" id="modalLabel">Hjälp <%- title%></h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
             <div class="modal-body">
-                <%= help !== undefined ? help : 'Hjälpen saknas' %></h1>
+                <%= help !==undefined ? help : 'Hjälpen saknas' %>
             </div>
         </div>
     </div>
 </div>
+
 </div>
 </div>   
 </body>
